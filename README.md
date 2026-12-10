@@ -48,5 +48,9 @@ Filters	Channel, Region, Product Category, Age Group, Gender, Campaign Name, Cam
 6.Open the Tableau workbook (.twbx) in Tableau Desktop or Tableau Public.
 7.Use the filters on the right to explore by channel, region, age group and more.
 
+## Dashboard
+<img width="1920" height="1080" alt="Screenshot 2026-09-07 004602" src="https://github.com/user-attachments/assets/60885885-6863-4f7e-9184-df12071f661d" />
+
+
 ## Author
 Devendra D Kadam| B.Tech Information Technology 
