@@ -8,7 +8,7 @@ Help marketing teams answer:
 •Is higher spend actually leading to higher revenue?
 
 ## Dataset
-- <a [Dataset]("https://github.com/<your-username>/<repo-name>/blob/main/Marketing_Campaign_Performance_Tableau_5000_Rows.csv")>Marketing Campaign Performance Data</a>
+
 - <a [Dataset]("https://github.com/<your-username>/<repo-name>/blob/main/Marketing_Campaign_Performance_Tableau_5000_Rows.csv")>Dataset</a>
 
 
